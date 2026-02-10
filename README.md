@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./plainsight-labs-logo-dark.svg" />
-    <img src="./plainsight-labs-logo.svg" alt="PlainSight Labs" width="160" />
+    <img src="./plainsight-labs-logo.svg" alt="PlainSight Lab" width="160" />
   </picture>
 </p>
 
 # Theme Governance
 
-This repository defines binding governance constraints for all PlainSight Labs public Hugo themes.
+This repository defines binding governance constraints for all PlainSight Lab public Hugo themes.
 
 Governed themes:
 - `hugo-theme-aperture`
